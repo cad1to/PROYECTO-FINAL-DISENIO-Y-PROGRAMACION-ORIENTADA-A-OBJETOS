@@ -10,6 +10,9 @@ import java.time.LocalDate;
  * y que extienden el gerente y el mesero (RN-30, RN-31).
  * </p>
  */
+// HERENCIA: Empleado hereda de Persona (id, nombre, datos de contacto y baja lógica) y a su vez
+// es la clase padre de Recepcionista, Camarista, Gerente y Mesero (3 niveles). El constructor
+// reutiliza el de Persona con super(...)
 public abstract class Empleado extends Persona {
     /** Salario base del periodo; es el único dato actualizable del empleado (RN-54). */
     protected double salarioBase;

@@ -25,7 +25,7 @@ public class HabitacionDoble extends Habitacion {
     }
 
     /** {@inheritDoc} Fórmula: {@code (tarifaBase + CARGO_CAMA_EXTRA × (numCamas - 1)) × noches} (RN-17). */
-    // POLIMORFISMO: sobrescritura de calcularTarifa(), suma el cargo de camas extra
+    // SOBRESCRITURA: redefine calcularTarifa(), suma el cargo de camas extra
     @Override
     public double calcularTarifa(int noches) {
         return (tarifaBase + CARGO_CAMA_EXTRA * (numCamas - 1)) * noches;

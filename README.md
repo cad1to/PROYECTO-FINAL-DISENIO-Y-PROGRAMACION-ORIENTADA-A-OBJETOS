@@ -27,9 +27,10 @@ Docente: Jose Antonio Vergara Camacho · Periodo: Agosto 2026 – Enero 2027
 4. [Diagrama de clases (UML)](#diagrama-de-clases-uml)
 5. [Requisitos](#requisitos)
 6. [Instalación y ejecución](#instalación-y-ejecución)
-7. [Documentación](#documentación)
-8. [Video explicativo](#video-explicativo)
-9. [Integrantes](#integrantes)
+7. [Trazabilidad](#trazabilidad)
+8. [Documentación](#documentación)
+9. [Video explicativo](#video-explicativo)
+10. [Integrantes](#integrantes)
 
 ---
 
@@ -464,6 +465,25 @@ Servicio ..> CategoriaServicio
 4. **Ejecutar.** Abre `src/main/java/interfaz/Main.java` y presiona el botón **Run** junto al método `main` (o `Shift + F10`).
 
 5. **Usar el sistema.** El menú aparece en la consola de IntelliJ. Escribe el número de la operación y presiona **Enter**; la opción `0` cierra el programa.
+
+---
+
+## Trazabilidad
+
+Cada concepto de POO está identificado en el código con un comentario `// CONCEPTO:` en el lugar donde aparece por primera vez. La tabla enlaza a un ejemplo de cada uno.
+
+| Concepto | Ejemplo en el código |
+|---|---|
+| Herencia | [`Empleado.java`](src/main/java/modelo/personas/Empleado.java), línea 13: `Empleado` hereda de `Persona` y es padre de los cuatro roles |
+| Abstracción | [`Habitacion.java`](src/main/java/modelo/alojamiento/Habitacion.java), línea 10: clase abstracta con `calcularTarifa()` abstracto y métodos concretos |
+| Interfaz | [`Habitacion.java`](src/main/java/modelo/alojamiento/Habitacion.java), línea 11: implementa `Facturable` y `Desactivable` |
+| Encapsulamiento | [`Habitacion.java`](src/main/java/modelo/alojamiento/Habitacion.java), línea 13: atributos `protected` con getters y métodos de negocio |
+| Sobrescritura | [`Gerente.java`](src/main/java/modelo/personas/Gerente.java), línea 45: redefine `calcularSueldo()` y reutiliza `super.calcularSueldo()` |
+| Polimorfismo | [`Factura.java`](src/main/java/modelo/facturacion/Factura.java), línea 59: `calcularCosto()` responde distinto según sea habitación o servicio |
+| Asociación | [`Reservacion.java`](src/main/java/modelo/reservas/Reservacion.java), línea 49: referencia a `Huesped`, `Habitacion` y `Factura` |
+| Agregación | [`Hotel.java`](src/main/java/servicio/Hotel.java), línea 38: agrupa habitaciones, empleados, huéspedes y servicios creados fuera de él |
+| Composición | [`Factura.java`](src/main/java/modelo/facturacion/Factura.java), línea 22: crea y controla sus propios `DetalleFactura` |
+| Dependencia | [`Factura.java`](src/main/java/modelo/facturacion/Factura.java), línea 58: usa un `Facturable` solo como parámetro |
 
 ---
 

@@ -25,7 +25,7 @@ public class ServicioLavanderia extends Servicio {
      * {@inheritDoc} Fórmula: {@code precioBase × prendas}; si es exprés, ese
      * monto se multiplica por {@code (1 + RECARGO_EXPRES)} (RN-21).
      */
-    // POLIMORFISMO: sobrescritura de calcularCosto(), con recargo si es exprés
+    // SOBRESCRITURA: redefine calcularCosto(), con recargo si es exprés
     @Override
     public double calcularCosto(int prendas) {
         validarCantidad(prendas);

@@ -42,6 +42,8 @@ public class Gerente extends Empleado {
      *
      * @return sueldo del periodo
      */
+    // SOBRESCRITURA: Gerente redefine calcularSueldo() de Empleado y reutiliza el método del padre
+    // con super.calcularSueldo() para sumarle el bono
     @Override
     public double calcularSueldo() {
         return super.calcularSueldo() + bonoMensual;

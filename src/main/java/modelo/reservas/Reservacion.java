@@ -46,6 +46,8 @@ public class Reservacion {
     protected EstadoReservacion estado;
     /** Cargo registrado por cancelación tardía; 0 si no aplica (RN-09). */
     protected double cargoCancelacion;
+    // ASOCIACIÓN: Reservacion referencia a un Huesped y a sus Habitaciones (y más adelante a su
+    // Factura); esos objetos existen por sí mismos y no dependen de la reservación
     /** Huésped que realiza la reservación. */
     protected Huesped huesped;
     /** Habitaciones reservadas (al menos una). */

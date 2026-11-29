@@ -17,7 +17,7 @@ public class HabitacionSencilla extends Habitacion {
     }
 
     /** {@inheritDoc} Fórmula: {@code tarifaBase × noches} (RN-16). */
-    // POLIMORFISMO: sobrescritura de calcularTarifa()
+    // SOBRESCRITURA: redefine calcularTarifa()
     @Override
     public double calcularTarifa(int noches) {
         return tarifaBase * noches;

@@ -35,6 +35,8 @@ public class Hotel {
      */
     protected String nombre;
     protected String direccion;
+    // AGREGACIÓN: Hotel agrupa Habitacion, Empleado, Huesped y Servicio, que se crean fuera del hotel
+    // y solo se registran en él; pueden existir sin el Hotel (la baja es lógica)
     protected List<Habitacion> habitaciones;
     protected List<Empleado> empleados;
     protected List<Huesped> huespedes;
@@ -132,7 +134,7 @@ public class Hotel {
     }
 
      /*
-        Agregación de métodos de búsqueda
+        Métodos de búsqueda auxiliares
 
         Para evitar repetir ciertas líneas de búsqueda, decidí implementar métodos que se dedicaran a ello
         para evitar repetir código y reciclar funciones.

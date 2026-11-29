@@ -16,7 +16,7 @@ public class ServicioRestaurante extends Servicio {
     }
 
     /** {@inheritDoc} Fórmula: {@code precioBase × platillos} (RN-19). */
-    // POLIMORFISMO: sobrescritura de calcularCosto()
+    // SOBRESCRITURA: redefine calcularCosto()
     @Override
     public double calcularCosto(int platillos) {
         validarCantidad(platillos);

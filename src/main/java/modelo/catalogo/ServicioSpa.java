@@ -16,7 +16,7 @@ public class ServicioSpa extends Servicio {
     }
 
     /** {@inheritDoc} Fórmula: {@code precioBase × sesiones} (RN-20). */
-    // POLIMORFISMO: sobrescritura de calcularCosto()
+    // SOBRESCRITURA: redefine calcularCosto()
     @Override
     public double calcularCosto(int sesiones) {
         validarCantidad(sesiones);
