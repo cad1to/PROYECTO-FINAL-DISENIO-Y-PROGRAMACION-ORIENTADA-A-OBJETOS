@@ -470,7 +470,7 @@ Servicio ..> CategoriaServicio
 
 ## Trazabilidad
 
-Cada concepto de POO está identificado en el código con un comentario `// CONCEPTO:` en el lugar donde aparece por primera vez. La tabla enlaza a un ejemplo de cada uno.
+Cada concepto de POO está identificado en el código con un comentario con su nombre (`// HERENCIA:`, `// ABSTRACCIÓN:`, `// POLIMORFISMO:`, etc.) en el lugar donde aparece por primera vez. La tabla enlaza a un ejemplo de cada uno.
 
 | Concepto | Ejemplo en el código |
 |---|---|
@@ -505,7 +505,7 @@ La documentación de análisis y diseño se encuentra en la carpeta [`Docs/`](Do
 
 En el video, cada integrante explica los conceptos de POO que programó, mostrando el código y la aplicación en ejecución.
 
-**[Ver video explicativo](PEGAR_AQUI_EL_ENLACE)**
+**[Ver video explicativo](https://drive.google.com/file/d/1eP3WXPQNYCE7jI5ApqKHq_GDrSbNCFCO/view?usp=sharing)**
 
 ---
 
